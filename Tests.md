@@ -22,7 +22,7 @@ Se evaluaron 8 casos de prueba en total (5 exitosos y 3 con fallo), validando la
 
 > **Evidencia de ejecución (`SerpienteTest`):**
 
-<img width="1917" height="500" alt="image" src="https://github.com/user-attachments/assets/7e6bf7c3-1c3a-4ecc-b5dc-d1ed70792d12" />
+<img width="1917" height="500" alt="image" src="https://github.com/user-attachments/assets/67c55dd2-6a84-479e-baa0-3e57d2415631" />
 
 ---
 
@@ -31,7 +31,7 @@ Se ejecutaron 7 casos de prueba en total (4 exitosos y 3 con fallo controlado), 
 
 > **Evidencia de ejecución (`SnakeControllerTest`):**
 
-<img width="1917" height="500" alt="image" src="https://github.com/user-attachments/assets/0ab9eb80-264c-418a-93e3-3bbad7126f0a" />
+<img width="1917" height="500" alt="image" src="https://github.com/user-attachments/assets/d8c5ba1a-7ea2-4324-b801-669793e11a75" />
 
 ---
 

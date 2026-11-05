@@ -22,7 +22,7 @@ Se evaluaron 8 casos de prueba en total (5 exitosos y 3 con fallo), validando la
 
 > **Evidencia de ejecución (`SerpienteTest`):**
 
-<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/7e6bf7c3-1c3a-4ecc-b5dc-d1ed70792d12" />
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/7e6bf7c3-1c3a-4ecc-b5dc-d1ed70792d12" />
 
 ---
 
@@ -31,7 +31,7 @@ Se ejecutaron 7 casos de prueba en total (4 exitosos y 3 con fallo controlado), 
 
 > **Evidencia de ejecución (`SnakeControllerTest`):**
 
-<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/0ab9eb80-264c-418a-93e3-3bbad7126f0a" />
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/0ab9eb80-264c-418a-93e3-3bbad7126f0a" />
 
 ---
 
@@ -40,7 +40,7 @@ Se validaron 6 casos de prueba en total (4 exitosos y 2 con fallo) enfocados en 
 
 > **Evidencia de ejecución (`GestorRankingTest`):**
 
-<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/d604396b-2b88-4802-bf0d-fb530fa6b320" />
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/d604396b-2b88-4802-bf0d-fb530fa6b320" />
 
 ---
 
@@ -52,8 +52,8 @@ Garantizan la estabilidad del almacenamiento local mediante SQLite, asegurando c
 > **Evidencia de persistencia:**
 
 ### ConexionBDTest
-<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/e712d3cd-3940-404a-8135-a454490ddb6e" />
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/e712d3cd-3940-404a-8135-a454490ddb6e" />
 
 ### PuntuacionDaoImplTest
-<img width="1917" height="650" alt="image" src="https://github.com/user-attachments/assets/f93fae1b-5044-4ad1-863c-056f0eae5b37" />
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/f93fae1b-5044-4ad1-863c-056f0eae5b37" />
 
